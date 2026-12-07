@@ -1,0 +1,19 @@
+{
+  "name": "king-of-weebs-tooling",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "smoke": "node smoke.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1",
+    "@playwright/test": "1.65.2",
+    "sharp": "0.35.6",
+    "svgo": "4.1.0"
+  }
+}
